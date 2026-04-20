@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF1D3"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#5D1C6A"
+        android:padding="16dp"
+        android:elevation="4dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Flashcard"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/etDeckName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:hint="Deck Name"
+                android:textColor="#5D1C6A"
+                android:textColorHint="#CA5995"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Choose Deck Color:"
+                android:textStyle="bold"
+                android:textColor="#5D1C6A"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical">
+                <Button android:id="@+id/btnColorBlue" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="5dp" android:backgroundTint="#3498DB"/>
+                <Button android:id="@+id/btnColorRed" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="5dp" android:backgroundTint="#E74C3C"/>
+                <Button android:id="@+id/btnColorGreen" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="5dp" android:backgroundTint="#2ECC71"/>
+                <Button android:id="@+id/btnColorYellow" android:layout_width="40dp" android:layout_height="40dp" android:layout_margin="5dp" android:backgroundTint="#F1C40F"/>
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/imgBtnHeader"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:background="#FFB090"
+                android:scaleType="centerCrop"
+                android:src="@android:drawable/ic_menu_camera" />
+
+            <EditText
+                android:id="@+id/etQuestion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="#5D1C6A"
+                android:textColorHint="#CA5995"
+                android:hint="Question" />
+
+            <EditText
+                android:id="@+id/etAnswer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="#5D1C6A"
+                android:textColorHint="#CA5995"
+                android:hint="Answer" />
+
+            <Button
+                android:id="@+id/btnOcrImport"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#FFB090"
+                android:textColor="#5D1C6A"
+                android:text="Camera OCR" />
+
+            <Button
+                android:id="@+id/btnPdfImport"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#FFB090"
+                android:textColor="#5D1C6A"
+                android:text="PDF File Import" />
+
+            <Button
+                android:id="@+id/btnSaveCard"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#5D1C6A"
+                android:text="SAVE TO DECK"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
